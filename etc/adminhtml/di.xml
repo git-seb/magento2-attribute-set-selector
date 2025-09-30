@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Catalog\Model\ResourceModel\Eav\Attribute">
+        <plugin name="seb_attribute_sets_plugin" type="Seb\AttributeSetSelector\Plugin\AttributeSavePlugin" />
+    </type>
+    <type name="Seb\AttributeSetSelector\Block\Adminhtml\Attribute\Edit\Tab\AttributeSets">
+        <arguments>
+            <argument name="attributeSetCollectionFactory" xsi:type="object">Magento\Eav\Model\ResourceModel\Entity\Attribute\Set\CollectionFactory</argument>
+            <argument name="entityTypeFactory" xsi:type="object">Magento\Eav\Model\Entity\TypeFactory</argument>
+            <argument name="resource" xsi:type="object">Magento\Framework\App\ResourceConnection</argument>
+        </arguments>
+    </type>
+</config>

@@ -1,0 +1,30 @@
+{
+    "name": "seb/attribute-set-selector",
+    "description": "Magento 2 module: Assign product attributes to attribute sets via admin multiselect tab.",
+    "type": "magento2-module",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Seb",
+            "email": "your@email.com"
+        }
+    ],
+    "version": "1.0.0",
+    "require": {
+        "php": ">=7.1",
+        "magento/framework": ">=101.0.0"
+    },
+    "autoload": {
+        "files": [
+            "app/code/Seb/AttributeSetSelector/registration.php"
+        ]
+    },
+    "extra": {
+        "map": [
+            [
+                "*",
+                "app/code/Seb/AttributeSetSelector"
+            ]
+        ]
+    }
+}
